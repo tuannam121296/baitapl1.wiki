@@ -5,7 +5,7 @@ Các thành phần cơ bản của máy tính gồm:
  - Tốc độ và hiệu suất của CPU là một trong những yếu quan trọng nhất giúp xác định một máy tính hoạt động tốt như thế nào. Về cơ bản, CPU là một tấm mạch rất nhỏ, bên trong chứa một tấm wafer silicon được bọc trong một con chip bằng gốm và gắn vào bảng mạch.
  - Tốc độ CPU được đo bằng đơn vị hezt (Hz) hay gigahertz (GHz), giá trị của con số này càng lớn thì CPU hoạt động càng nhanh.
  - Một hertz (Hz) được hiểu là một dao động trong mỗi giây, còn một gigahertz là 1 tỷ dao động trong mỗi giây. Tuy nhiên tốc độ CPU không chỉ được đo lường bằng giá trị Hz hay GHz bởi CPU của mỗi hãng sẽ có những công nghệ cải thiện hiệu năng khác nhau nhằm làm tăng thông lượng dữ liệu theo cách riêng.
-2. RAM ( Random Access memory ) Bộ nhớ truy cập ngẫu nhiên.
+2. RAM ( Random Access Memory ) Bộ nhớ truy cập ngẫu nhiên.
 
  - Tạo thành một không gian nhớ tạm để máy tính hoạt động. Tuy cũng gọi là bộ nhớ, nhưng bạn đừng lầm tưởng chúng chứa dữ liệu của mình bởi khi tắt máy tính thì RAM chẳng còn nhớ gì dữ liệu từng được máy tính lưu trên đó.Hay nói cụ thể hơn, RAM chỉ là nơi tạm nhớ những gì cần làm để CPU có thể xử lý nhanh hơn do tốc độ truy xuất trên RAM nhanh hơn rất nhiều lần so với ổ cứng (nơi thật sự lưu dữ liệu của bạn) hay các thiết bị lưu trữ khác như thẻ nhớ, đĩa quang.
  - Bộ nhớ RAM càng nhiều thì máy tính của bạn có thể mở cùng lúc nhiều ứng dụng mà không bị chậm. Nhìn chung thì thêm RAM cũng có thể làm cho một số ứng dụng chạy tốt hơn.
